@@ -1,0 +1,5 @@
+{
+  "name": "TemanQ AI Chat",
+  "description": "An AI-powered study assistant (TemanQ AI) that integrates with Moodle and Google Sheets for task reminders and student onboarding.",
+  "requestFramePermissions": ["geolocation"]
+}
